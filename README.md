@@ -4,9 +4,28 @@ An open **Agent Skill** for building **100% native, editable Adobe After Effects
 
 Designed to replace flat slide/opacity animations with real **3D camera zoom-in/out choreography**, **speed-linked optical blur**, **physical mograph match-cuts**, and **native vector Trim-Paths logo animations**.
 
+## Live Rendered Proof (100% Native After Effects 2024)
+
+Built live via CEP Bridge (`127.0.0.1:49152`) for [kexlyu24/wisp](https://github.com/kexlyu24/wisp) — **1080×1080, 60fps, 15.20s**, 0 expression errors, zero flat slide/opacity transitions:
+
+<p align="center">
+  <a href="./assets/wisp_promo_1080sq60.mp4">
+    <img src="./assets/wisp_promo_preview.gif" alt="Live 60fps native AE 2024 Wisp promo animated preview (click for full MP4 with audio)" width="520" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="./assets/wisp_promo_1080sq60.mp4"><strong>▶ Watch Full 1080×1080 60fps MP4 (with 124 BPM Audio + Synced SFX, 5.56 MB)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/aoisaki01/ae-mograph-promo-skill/raw/main/assets/wisp_promo_1080sq60.mp4">⬇ Direct Download MP4</a>
+</p>
+
+<details>
+<summary><strong>View 16-Frame Full-Motion Proof Sheet</strong></summary>
 <p align="center">
   <img src="./assets/wisp_promo_proof_sheet.png" alt="16-frame 1080x1080 60fps native AE 2024 mograph promo proof sheet" width="760" />
 </p>
+</details>
 
 ---
 
